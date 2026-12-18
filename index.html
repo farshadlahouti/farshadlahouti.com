@@ -4,20 +4,97 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Farshad Lahouti</title>
-  <meta name="robots" content="noindex">
-  <style>
-    body { margin: 0; min-height: 100vh; display: grid; place-items: center; background: #fbfaf7; color: #1d1d1b;
-           font-family: Georgia, serif; text-align: center; padding: 1.5rem; }
-    h1 { font-weight: 400; font-size: 2rem; margin: 0 0 .5rem; }
-    p { color: #7a776f; margin: 0; }
-    a { color: #23506b; }
-    @media (prefers-color-scheme: dark) { body { background: #151514; color: #ecebe6; } a { color: #8fb9d1; } }
-  </style>
+  <meta name="description" content="Farshad Lahouti writes about information, intelligence and decision making in human and AI systems. Researcher, educator and founder of Vicinia.">
+  <link rel="canonical" href="https://farshadlahouti.com/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Farshad Lahouti">
+  <meta property="og:description" content="Farshad Lahouti writes about information, intelligence and decision making in human and AI systems. Researcher, educator and founder of Vicinia.">
+  <meta property="og:url" content="https://farshadlahouti.com/">
+  <meta property="og:image" content="https://farshadlahouti.com/assets/img/headshot.jpg">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
-  <div>
-    <h1>Farshad Lahouti</h1>
-    <p>Site coming soon. Meanwhile, my essays are on <a href="https://farshadlahouti.substack.com">Substack</a>.</p>
-  </div>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <a class="site-name" href="index.html">Farshad Lahouti</a>
+    <nav class="site-nav" aria-label="Main">
+      <a href="index.html" aria-current="page">Home</a>
+      <a href="writing.html">Writing</a>
+      <a href="work.html">Work</a>
+      <a href="photography.html">Photography</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <main id="main">
+
+    <section class="hero">
+      <div>
+        <p class="eyebrow">Researcher · Educator · Founder</p>
+        <h1>Essays on information, intelligence and decision making in human and AI systems.</h1>
+        <p class="lede">For more than twenty-five years my work has returned to one question: how can information be acquired, communicated and combined to enable reliable inference and decisions? I have pursued it as a professor, a research scientist at Caltech, and a founder building AI systems for the physical world. Today I ask it of individual and collective decisions in systems made of people and machines.</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="writing.html">Read the essays</a>
+          <a class="btn" href="about.html">About me</a>
+        </div>
+      </div>
+      <img class="hero-photo" src="assets/img/headshot.jpg" width="640" height="640" alt="Portrait of Farshad Lahouti">
+    </section>
+
+    <section>
+      <p class="eyebrow">What I write about</p>
+      <div class="grid-3">
+        <div>
+          <span class="num">01</span>
+          <h3>Intelligence, cognition &amp; education</h3>
+          <p>What learning is for when information and production are nearly free, and how human and machine reasoning can strengthen rather than replace each other.</p>
+        </div>
+        <div>
+          <span class="num">02</span>
+          <h3>Systems, decisions &amp; optimization</h3>
+          <p>What our systems are actually optimizing, how trust and objectives are designed, and how people, organizations and AI agents reach decisions together: the problem of collective decision making.</p>
+        </div>
+        <div>
+          <span class="num">03</span>
+          <h3>AI in the physical world</h3>
+          <p>Sensing, spatial intelligence and digital twins: what it takes for intelligent systems to perceive, model and act in real environments.</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <p class="eyebrow">Latest essay</p>
+      <ul class="essays">
+        <li>
+          <a class="title" href="https://farshadlahouti.substack.com/p/dad-i-wish-ai-wasnt-invented">Dad, I Wish AI Wasn't Invented</a>
+          <p>What should education become when answers are almost free?</p>
+          <span class="tag">Substack</span>
+        </li>
+      </ul>
+      <div class="actions">
+        <a class="btn" href="writing.html">All essays</a>
+        <a class="btn" href="https://farshadlahouti.substack.com/subscribe">Subscribe on Substack</a>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <span>&copy; <span id="yr">2026</span> Farshad Lahouti. All rights reserved.</span>
+    <nav aria-label="Elsewhere">
+      <a href="https://farshadlahouti.substack.com" rel="me">Substack</a>
+      <a href="https://www.linkedin.com/in/farshad-lahouti-b4ab658/" rel="me">LinkedIn</a>
+      <a href="https://scholar.google.com/citations?user=LtkNCLIAAAAJ&hl=en" rel="me">Google Scholar</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </footer>
+  <script>document.getElementById('yr').textContent = new Date().getFullYear();</script>
 </body>
 </html>

@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact · Farshad Lahouti</title>
+  <meta name="description" content="Get in touch with Farshad Lahouti.">
+  <link rel="canonical" href="https://farshadlahouti.com/contact.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Contact · Farshad Lahouti">
+  <meta property="og:description" content="Get in touch with Farshad Lahouti.">
+  <meta property="og:url" content="https://farshadlahouti.com/contact.html">
+  <meta property="og:image" content="https://farshadlahouti.com/assets/img/headshot.jpg">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <a class="site-name" href="index.html">Farshad Lahouti</a>
+    <nav class="site-nav" aria-label="Main">
+      <a href="index.html">Home</a>
+      <a href="writing.html">Writing</a>
+      <a href="work.html">Work</a>
+      <a href="photography.html">Photography</a>
+      <a href="about.html">About</a>
+      <a href="contact.html" aria-current="page">Contact</a>
+    </nav>
+  </header>
+
+  <main id="main">
+
+    <section class="prose" style="padding-top:4rem">
+      <p class="eyebrow">Contact</p>
+      <h1>Get in touch</h1>
+      <p class="lede">I welcome conversations about the essays, research collaboration, speaking, and advisory work. Messages come directly to me.</p>
+
+      <form id="contact-form" action="https://api.web3forms.com/submit" method="POST">
+        <input type="hidden" name="access_key" value="06d45b69-a24f-4950-858d-bb96e8ded2f5">
+        <input type="hidden" name="subject" value="New message from farshadlahouti.com">
+        <input type="hidden" name="from_name" value="farshadlahouti.com">
+        <input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+
+        <div class="field">
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name" required autocomplete="name">
+        </div>
+        <div class="field">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" required autocomplete="email">
+        </div>
+        <div class="field">
+          <label for="topic">About</label>
+          <select id="topic" name="topic">
+            <option>An essay</option>
+            <option>Research collaboration</option>
+            <option>Speaking</option>
+            <option>Advisory or board role</option>
+            <option>Something else</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" required></textarea>
+        </div>
+        <button class="btn btn-primary" type="submit">Send message</button>
+        <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+      </form>
+      <p class="small muted" style="margin-top:2rem">You can also reach me on <a href="https://www.linkedin.com/in/farshad-lahouti-b4ab658/">LinkedIn</a>.</p>
+    </section>
+    <script>
+      (function () {
+        var form = document.getElementById('contact-form');
+        var status = document.getElementById('form-status');
+        form.addEventListener('submit', function (e) {
+          e.preventDefault();
+          status.textContent = 'Sending…';
+          fetch(form.action, { method: 'POST', headers: { 'Accept': 'application/json' }, body: new FormData(form) })
+            .then(function (r) { return r.json(); })
+            .then(function (d) {
+              if (d.success) { form.reset(); status.textContent = 'Thank you. Your message has been sent.'; }
+              else { status.textContent = 'Something went wrong. Please try again, or reach me on LinkedIn.'; }
+            })
+            .catch(function () { status.textContent = 'Something went wrong. Please try again, or reach me on LinkedIn.'; });
+        });
+      })();
+    </script>
+
+  </main>
+
+  <footer class="site-footer">
+    <span>&copy; <span id="yr">2026</span> Farshad Lahouti. All rights reserved.</span>
+    <nav aria-label="Elsewhere">
+      <a href="https://farshadlahouti.substack.com" rel="me">Substack</a>
+      <a href="https://www.linkedin.com/in/farshad-lahouti-b4ab658/" rel="me">LinkedIn</a>
+      <a href="https://scholar.google.com/citations?user=LtkNCLIAAAAJ&hl=en" rel="me">Google Scholar</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </footer>
+  <script>document.getElementById('yr').textContent = new Date().getFullYear();</script>
+</body>
+</html>
